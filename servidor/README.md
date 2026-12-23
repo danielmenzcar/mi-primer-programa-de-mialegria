@@ -11,4 +11,4 @@ Al instalarlo pide dos datos secretos:
 
 **Nunca pongas esos datos en este repositorio.** Van solo en Cloudflare.
 
-Topes: 10 dólares al mes (`TOPE_USD_MES`) y 150 consultas al día por persona (`CONSULTAS_DIA`). Al llegar al tope, deja de contestar.
+Topes: 60 dólares al mes (`TOPE_USD_MES`) y 150 consultas al día por persona (`CONSULTAS_DIA`). Al llegar al tope, deja de contestar.
